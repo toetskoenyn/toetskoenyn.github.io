@@ -7,3 +7,10 @@
 
 # Generated from _extensions/tufte/fonts by render-html.sh
 _extensions/tufte/assets/fonts.css
+
+# Pipeline working folders: raw sources and drafts never go to the public repo
+_inbox/
+_drafts/
+_sources/
+_pipeline/logs/
+_pipeline/.lock/
