@@ -4,6 +4,8 @@ Goal: drop a Markdown source (a NotebookLM synthesis, a draft article) into a fo
 
 This file is the brief for every agent that builds or runs the pipeline. The prompts in §9 each point back here.
 
+**Status (2 December 2026):** prompts 1–5 and 7 are built. `CONVENTIONS.md`, `VOICE.md`, the four agents in `.claude/agents/`, `check.sh`, `preview.sh`, `promote.sh`, `run.sh`, the launchd plist, and the `/process-inbox` skill are in place. Processed inbox files move to `_inbox/.processed/`. Still open: the permissions allowlist in `.claude/settings.json`, which headless runs need, and the launchd agent, which isn't loaded yet.
+
 ---
 
 ## 1. What exists today

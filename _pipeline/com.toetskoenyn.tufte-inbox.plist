@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Watches _inbox/ and runs the pipeline when a file arrives.
+  Install:   cp _pipeline/com.toetskoenyn.tufte-inbox.plist ~/Library/LaunchAgents/
+             launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.toetskoenyn.tufte-inbox.plist
+  Remove:    launchctl bootout gui/$(id -u)/com.toetskoenyn.tufte-inbox
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.toetskoenyn.tufte-inbox</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/sh</string>
+    <string>/Users/marem/Documents/tufte-typst/_pipeline/run.sh</string>
+  </array>
+  <key>WatchPaths</key>
+  <array>
+    <string>/Users/marem/Documents/tufte-typst/_inbox</string>
+  </array>
+  <key>ThrottleInterval</key>
+  <integer>60</integer>
+  <key>StandardOutPath</key>
+  <string>/Users/marem/Documents/tufte-typst/_pipeline/logs/launchd.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/marem/Documents/tufte-typst/_pipeline/logs/launchd.log</string>
+</dict>
+</plist>
