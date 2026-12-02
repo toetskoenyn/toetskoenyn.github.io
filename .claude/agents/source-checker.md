@@ -19,6 +19,7 @@ Rules for editing:
 - Change prose only to fix a confirmed fact, soften an overclaim, or swap a citation. Keep the author's structure and voice.
 - When you resolve a TODO, remove it. When you leave something unverified, make sure a TODO comment explains what is unchecked and what would settle it, as in `CONVENTIONS.md` §6.
 - Add page numbers only from pages you saw.
+- When checking a column, if an error you correct also appears in the handout (`<slug>.qmd`), correct it there too, with the same source, and say so in the finding. The two must not disagree.
 - Use `note = {Accessed D Month YYYY}` with today's date for web sources you read.
 
 Record findings in `_drafts/<slug>/review.md` (create it if needed). Put them under a heading `## Source check: <file name>`, one per line:

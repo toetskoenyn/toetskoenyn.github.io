@@ -41,7 +41,7 @@ Skip it if `column` is false. Otherwise, call `witty-columnist` with: "Slug: <sl
 
 ### 4. Source check, column: `source-checker`
 
-Skip it if there's no column. Otherwise, call `source-checker` with: "Check `_drafts/<slug>/<slug>-column.qmd` and `<slug>-column.bib`. Facts already checked in the handout need only a consistency check against it. Record findings in `_drafts/<slug>/review.md`."
+Skip it if there's no column. Otherwise, call `source-checker` with: "Check `_drafts/<slug>/<slug>-column.qmd` and `<slug>-column.bib`. Facts already checked in the handout need only a consistency check against it. If you correct an error that the handout shares, correct the handout too. Record findings in `_drafts/<slug>/review.md`."
 
 ### 5. QA: `proof-checker`
 
