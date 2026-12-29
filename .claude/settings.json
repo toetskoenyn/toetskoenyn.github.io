@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(_pipeline/check.sh:*)",
+      "Bash(_pipeline/preview.sh:*)",
+      "Bash(_pipeline/promote.sh:*)",
+      "Bash(./publish.sh)",
+      "Bash(mkdir -p _drafts/:*)",
+      "Bash(mkdir -p _inbox/.processed)",
+      "Bash(mv _inbox/:*)",
+      "Bash(cp _inbox/:*)",
+      "Bash(cp -R _inbox/:*)",
+      "Bash(pdftotext:*)",
+      "Bash(pdffonts:*)",
+      "Bash(pdfinfo:*)",
+      "Bash(ls:*)",
+      "Bash(wc:*)",
+      "Bash(date:*)",
+      "Bash(grep:*)",
+      "WebSearch",
+      "WebFetch"
+    ],
+    "deny": [
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)"
+    ]
+  }
+}

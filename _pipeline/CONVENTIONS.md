@@ -104,6 +104,8 @@ Never use: `**bold**` (it renders as small caps; not emphasis), headings deeper 
 - Page ranges with `--`. Escape `&` as `\&`.
 - The citation style recases English titles. Protect anything that mustn't change with inner braces: a whole non-English title or subtitle (`title = {Die Fugger in Rom, 1495--1523: {Mit Studien zur Geschichte des kirchlichen Finanzwesens jener Zeit}}`), and acronyms and proper nouns inside an English one (`{NATO}`, `{Fugger}`).
 - Use curly apostrophes and quotes in titles (`Money’s`, `‘Sponsored by Fugger’`), as the text does.
+- An edited volume with no author (`editor` only) prints as "N. P. Tanner." in the reference list. Give the editor as `author` too, surname first: `author = {Tanner, Norman P.}, editor = {Tanner, Norman P.}`.
+- No LaTeX commands (`\,`, `\'e`, `\textit`): the citation engine prints them literally. Write Unicode (`é`, `–`, a plain space). `--` for page ranges and `\&` are the only exceptions.
 - No "A.D." or other dotted abbreviations at the end of a title: the style adds a full stop and prints "A.D..". Put the date in `year` or drop it.
 - Record doubts about an entry in a `@comment{Key: ...}` line above it.
 - Weak sources (a YouTube video, an unsourced blog, a tourism site) may stay only for what they alone can show (for example, that a popular account exists). Replace them with scholarship wherever a claim matters.

@@ -7,7 +7,8 @@
 # Moves <slug>.qmd/.bib and <slug>-column.qmd/.bib to the project root and
 # the draft's images to images/ (renamed to <slug>-<name> if needed, with the
 # references updated). Archives source.md and review.md to _sources/ as
-# <slug>.md and <slug>-review.md, then deletes the draft folder.
+# <slug>.md and <slug>-review.md, and moves anything else left in the draft
+# folder (such as supplied PDFs) to _sources/<slug>-materials/.
 # Refuses to overwrite anything. Doesn't commit or publish: run ./publish.sh.
 set -eu
 cd "$(dirname "$0")/.."
@@ -75,5 +76,15 @@ done
 mkdir -p _sources
 [ -f "$draft/source.md" ] && mv "$draft/source.md" "_sources/$slug.md"
 [ -f "$draft/review.md" ] && mv "$draft/review.md" "_sources/$slug-review.md"
-rm -rf "$draft"
+# Anything else left in the draft (supplied PDFs, extracted texts, status.json)
+# is kept, not deleted: it may be the user's only copy.
+rmdir "$draft/images" 2>/dev/null || true
+if [ -n "$(ls -A "$draft")" ]; then
+  keep=_sources/$slug-materials
+  [ -e "$keep" ] && keep=$keep-$(date +%Y%m%d%H%M%S)
+  mv "$draft" "$keep"
+  echo "Kept the rest of the draft folder in $keep/"
+else
+  rmdir "$draft"
+fi
 echo "Promoted $slug. Run ./publish.sh to publish."
