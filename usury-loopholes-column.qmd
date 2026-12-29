@@ -1,0 +1,49 @@
+---
+title: "Zero per cent commission"
+subtitle: "The usury ban and the merchant-bankers who moved the charge into the rate"
+date: "2026-12-02"
+running: "Zero per cent commission · The usury ban as a price sign"
+bibliography: usury-loopholes-column.bib
+---
+
+[An opinion column drawn from the handout [Interest by other names](usury-loopholes.html). Full references at the end.]{.marginnote}*The medieval Church never stopped lenders charging for credit. What it controlled was the sign above the counter, and the sign said zero.*
+
+[At the airport bureau]{.newthought} the board above the counter says 0% commission in letters a foot high. You hand over £200 for euros, and on the train you check the rate on your phone. The two numbers are not the same.
+
+Strictly, nobody lied to you. The fee just wasn't called commission. It had moved into the exchange rate, where the sign didn't have to mention it.[@Kubiak2017]
+
+That counter is a fair model of how Europe lent and borrowed for centuries under the Church's ban on usury. The ban was real and the penalties were serious. The charge for credit didn't vanish. It moved.
+
+[Start with the rule]{.newthought}, because it was stricter than most people now assume. Usury did not mean excessive interest. It meant any return at all beyond the sum lent.[@NoguesMarco2018, 8] Thomas Aquinas argued that a borrower uses coin by spending it, so a lender who charges for the coin and then for its use is selling the same thing twice, a sin of injustice.[@Aquinas1920] In 1179 the Third Lateran Council denied notorious usurers communion and Christian burial. At the Council of Vienne in 1311–12 the Church went further: anyone who stubbornly held that usury was no sin was to be punished as a heretic.[@Tanner1990, 223, 384–85]
+
+Look at what that last rule went after. The heresy lay in the belief, not the practice: in saying out loud that a charge for credit was fine. It was, in effect, a rule about the sign.
+
+[How a bill worked, with a table of the four parties: see the handout, [§3](usury-loopholes.html).]{.marginnote}Merchants still needed credit, and the people who supplied it were not going to work for nothing. On Raymond de Roover's account, their favourite answer was the bill of exchange.[@DeRoover1967, 265] A merchant in one city advanced local money. The borrower drew a bill, payable months later in another city and another currency, to the lender's correspondent there.[@DeRoover1967, 267] Four parties, two places.[@NoguesMarco2018, 4] The lender's return sat inside the exchange rate, and the Church accepted that price as payment for the risk and trouble of settling a debt abroad.[@NoguesMarco2018, 9]
+
+Zero per cent commission, in other words. The margin was in the rate.
+
+For lending at home, where no money needed to travel, there was dry exchange. The bill was drawn on someone abroad, sometimes a person who did not exist, protested for non-payment and sent back, and the borrower repaid at home with something very like interest.[@NoguesMarco2018, 10] Picture a bureau de change where no one ever leaves the country.
+
+Why would a zero on the board matter so much? Kristina Shampanier, Nina Mazar and Dan Ariely found that people react to a price of zero as if it did not just cut the cost of a thing but added to its value.[@Shampanier2007, 742] At a booth in MIT's student centre, when a Hershey's Kiss cost one cent and a Lindt truffle fifteen, about a quarter of those who took a chocolate chose the Kiss. Make the Kiss free and the truffle fourteen cents, and more than two thirds did. The gap between the two prices had not changed. Only the zero was new.[@Shampanier2007, 747]
+
+The experiment was about chocolate, not conscience. But the medieval zero had a pull of its own. A contract with no usury on its face kept a lender at the altar rail and, in the end, in the churchyard.
+
+[See the handout, [§4](usury-loopholes.html), on the triple contract and its critics.]{.marginnote}The year 1515 was a busy one for the sign-writers. In Germany a newer product had been spreading since the late fifteenth century: the triple contract.[@GarciaUlecia1979, 129–30] An investor put money into a partnership, insured his capital against loss, and then traded an uncertain profit for a fixed one, usually 5%. Each piece was defended as lawful on its own. Together they returned the capital plus a fixed sum.[@GarciaUlecia1979, 129] Critics said that once the risk was gone, so was the partnership, and what was left was a loan at interest.[@Decock2021, 238; @GarciaUlecia1979, 139]
+
+In April 1515 Cajetan, head of the Dominican order, advised against it, though how firmly is disputed: Wim Decock reads his opinion as almost wholly negative, John Noonan as "very weak and hesitant".[@Decock2021, 238; @Noonan1957, 211–12] Johannes Eck of Ingolstadt (born Johannes Maier) had already argued for five per cent in a written opinion for Jakob Fugger in September 1514, and in July 1515 he defended it in a disputation at Bologna, on a journey Fugger paid for. The dispute ended without a decision.[@Haberlein2012, 180–81; @GarciaUlecia1979, 131 and n. 5; @Noonan1957, 208–9 and n. 15] Seventy-one years later, in 1586, a bull of Sixtus V condemned partnerships that guaranteed the investor's capital or promised a fixed sum each year or month, and declared them usurious.[@Bullarium1883, 783–86] In Alberto García Ulecia's reading that amounted to condemning the triple contract.[@GarciaUlecia1979, 142] Noonan finds that it changed little: it was received nowhere, and neither theologians nor later popes took it to outlaw the contract.[@Noonan1957, 220–21]
+
+Where a bill or a partnership didn't fit, there was always the small print. A lender could claim compensation for the profit he gave up by not trading with the money, or an agreed penalty for late repayment, which needed no proof of loss.[@Jones2008] A borrower could simply sign for a larger debt than the sum he received.[@NoguesMarco2018, 8–9]
+
+Then, on 4 May 1515, the Fifth Lateran Council issued the bull *Inter multiplices*. It approved the *monti di pietà*, charitable pawnshops that charged borrowers a moderate fee towards their costs, and declared such lending "meritorious". In setting out its opponents' case, it also gave a definition of usury: gain drawn from a thing that produces nothing, "without any work, any expense or any risk".[@Tanner1990, 626–27]
+
+[How far the 1515 bull reached is disputed; see the handout, [§6](usury-loopholes.html).]{.marginnote}So the charge the council printed on the board in plain sight belonged to a pawnshop for the poor, and it covered costs, not profit. The bull did not lift the ban. Every other lender kept the zero, and kept arguing about what lay behind it.
+
+[Who gains from a sign]{.newthought} that says zero? A plain loan at interest is a simple contract. A bill drawn on a correspondent abroad, or three contracts stacked into one, is not. Mark Koyama argues that the ban worked as a barrier to entry. Profitable lending was left to the few merchants able to draft around the rules, and secular rulers, the Church and a small number of merchant-bankers shared the monopoly rents. On his reading, that helps explain why the ban lasted so long.[@Koyama2010, 420–21]
+
+Martin Luther, when he came to it, aimed at the owners of the counter. In 1520 he wrote: "we must put a bit in the mouth of the Fuggers and similar companies."[@Luther1520] In 1524 he attacked the merchants' rule "I may sell my goods as dear as I can", which he said opened "every door and window to Hell".[@Luther1524, 174]
+
+[See the handout, [§8 and §9](usury-loopholes.html).]{.marginnote}It is tempting to make him the man who tore the sign down. The evidence won't carry it. His writings on trade came after the quarrel over indulgences, not before it, and nothing cited in the handout shows that these contracts helped cause the Reformation.
+
+None of this makes the merchants hypocrites. They lived under a rule that forbade a price and in a world that needed one, and they did what anyone at that airport counter would do: they found where the number could go. If Koyama is right, the cost fell on borrowers with fewer lenders to choose from, and on lenders too small to pay for the drafting.
+
+The sign said zero for centuries. The rate never did.

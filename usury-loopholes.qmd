@@ -1,0 +1,138 @@
+---
+title: "Interest by other names"
+subtitle: "How merchant-bankers lent at a profit under the Church’s usury ban"
+date: "2026-12-02"
+running: "Interest by other names · Usury and its loopholes"
+bibliography: usury-loopholes.bib
+---
+
+[A synthesis of work on the medieval usury ban and the contracts merchant-bankers used to work within it, resting mainly on Noonan, de Roover and reference articles. Full references at the end.]{.marginnote}*Merchant-bankers, canonists and the usury ban*\
+Florence · Augsburg · Bologna · Rome · Wittenberg, 1179–1524\
+[Financial history · canon law · Reformation]{.smallcaps}
+
+# 1. Summary
+
+Medieval canon law forbade usury, which it defined not as excessive interest but as any return beyond the principal on a loan of money or other goods consumed in use.[@DeRoover1967, 258–59; @Noonan1957; @Vermeersch1912; @NoguesMarco2018, 8] Yet by the early sixteenth century Italian and south German merchant-bankers were earning regular returns on credit. They did so mainly through contracts that canon lawyers and theologians did not class as loans.[@DeRoover1967, 259, 265; @NoguesMarco2018, 9–10]
+
+This handout looks at four of them: the bill of exchange and its variants, where the lender’s return lay in the exchange rate; the triple contract, a bundle of partnership and insurance agreements that yielded a fixed 5%; the extrinsic titles, which let a lender claim compensation for loss or forgone profit; and loans secured on goods and revenues. It then turns to the bull *Inter multiplices* of 1515, which approved charitable pawnshops that charged for their costs, to the debate over who gained from the ban, and to Luther’s attacks on the Fuggers and on merchant practice in 1520 and 1524.
+
+Some common claims about these devices go further than the evidence: that they were all accepted as lawful, that the 1515 bull freed banking from the ban, and that they helped cause the Reformation. §9 sets out where the evidence stops.
+
+::: {.verdict label="Main argument"}
+The usury ban did not stop lending for profit. It shaped the forms lending took: merchant-bankers took their returns through contracts of exchange, partnership and compensation, while the plain loan at interest stayed forbidden.
+:::
+
+# 2. What the Church forbade
+
+[The prohibition rested]{.newthought} on scripture. The Vulgate text of Luke 6:35, *mutuum date, nihil inde sperantes* (“lend, hoping for nothing again”), was read alongside the Old Testament bans on taking interest from a brother: Exodus 22:25, Leviticus 25:35–37 and Deuteronomy 23:19–20.[@Vermeersch1912; @Jones2008]
+
+In the thirteenth century Thomas Aquinas joined this to Aristotle’s view that money was barren, made only to serve exchange. In a loan of things consumed in use (a *mutuum*), such as grain, wine or coin, ownership passed to the borrower, and using the thing meant using it up. To charge both for the thing and for its use was, Aquinas argued, to sell the same thing twice, or to sell something that did not exist, and so a sin of injustice.[@Aquinas1920; @Vermeersch1912; @Jones2008] In classing money with goods consumed in use, the scholastics took it to be sterile: *pecunia pecuniam non parit*, money does not breed money.[@DeRoover1967, 259] Noonan argues that this “barren-metal” idea was only a secondary support for the ban, popular in its appeal; what mattered was that money was consumed in use.[@Noonan1957, 395]
+
+A second argument, set out by William of Auxerre early in the thirteenth century, was that the usurer sold time, “which is common to all creatures”. It became the standard objection to charging more for goods sold on credit.[@Noonan1957, 43–44] Le Goff reads it as the Church’s view that time belonged to God alone and could not be a source of profit.[@LeGoff1970, 152]
+
+The ban was written into church law over many centuries.[@Vermeersch1912] Canon 25 of the Third Lateran Council (1179) denied notorious usurers communion and Christian burial. At the Council of Vienne (1311–12) the decree *Ex gravi* excommunicated rulers and magistrates who made or kept laws allowing usury, and ordered that anyone who stubbornly held that usury was no sin be punished as a heretic.[@Tanner1990, 223, 384–85; @Vermeersch1912] The charge of heresy attached to the belief, not to the practice.
+These were the rules within which the devices below were developed. A lender who wanted to stay within them could not simply write a contract for a loan at interest.
+
+# 3. Bills of exchange
+
+[The bill of exchange]{.newthought} was, on de Roover’s account, the bankers’ favourite way of lending at a profit.[@DeRoover1967, 265] Italian merchant-bankers spread it through branch networks across Europe.[@NoguesMarco2018, 11] It did two jobs: it made payments between distant markets without moving coin, and it extended credit.[@NoguesMarco2018, 1, 4]
+
+In its usual form it involved four parties in two places:[@NoguesMarco2018, 4]
+
+| Party     | Place    | Role                                                    |
+|-----------|----------|---------------------------------------------------------|
+| Deliverer | Market A | The lender: advances local money to the taker           |
+| Taker     | Market A | The borrower: draws a bill on his correspondent abroad  |
+| Payer     | Market B | The taker’s correspondent: pays the bill when it falls due |
+| Payee     | Market B | The deliverer’s correspondent: receives the payment     |
+
+The bill fell due after the *usance*, the customary time allowed between the two markets: three months between Italy and London, for example, but two between Italy and Bruges.[@DeRoover1967, 267] Theologians accepted that the transaction was not a loan but an exchange (*cambium*). San Bernardino classed it as a *permutatio*, an exchange of currencies, and in form a bill was always a sale, never a loan.[@DeRoover1967, 265, 268; @Noonan1957, 176] The lender’s return was hidden in the exchange rate, which depended on distance and on time. Church doctrine accepted the price of a bill as payment for the risks and effort of settling a debt abroad.[@DeRoover1967, 266–67; @NoguesMarco2018, 9]
+
+For credit at home, where no money needed to travel, two variants were used:[@NoguesMarco2018, 10]
+
+1. *Dry exchange* (*cambium siccum*). A borrower took money from a local banker in exchange for a bill drawn on someone abroad, sometimes an imaginary person. At maturity the bill was protested for non-payment and came back, and the borrower repaid the banker at home, with a return much like interest.
+2. *Exchange and re-exchange* (*cambium et recambium*). Two bills were drawn back to back: the first sent funds to a foreign market, the second brought them home. The lender’s return came from the gap between the rates in the two places.
+
+Dry exchange was the variant the theologians found hardest to excuse. San Bernardino condemned every form of it as a disguised loan, and Sant’Antonino and most other theologians agreed.[@DeRoover1967, 268, 270] In 1571 Pius V’s bull *In eam* condemned it outright.[@Noonan1957, 333] Exchange and re-exchange through a real correspondent abroad was easier to defend: Navarrus defended it, and in 1631 a Roman congregation accepted it, provided the money was actually paid in another place.[@Noonan1957, 333–34] It paid well. Calculations for Bruges, London and Venice between about 1437 and 1481 give returns of 15.6% to 20.9%, rising with the length of the loan, well above what Venice and Florence paid on their long-term debts.[@Neal2015, 37]
+
+# 4. The five per cent contract
+
+[Bills of exchange suited]{.newthought} firms with branches abroad. An investor who wanted a fixed return from a business at home needed something else. The answer that took shape in the late fifteenth century, first in Germany, was the triple contract (*contractus trinus*).[@GarciaUlecia1979, 129–30] It joined three agreements, each defended as lawful on its own:[@GarciaUlecia1979, 129, 134]
+
+| Contract                                   | What the investor did                                             |
+|--------------------------------------------|-------------------------------------------------------------------|
+| Partnership (*societas*)                   | Put capital into a business for a share of its profits and losses |
+| Insurance of the capital (*assecuratio sortis*) | Gave up part of the expected profit to secure the capital against loss |
+| Insurance of the profit (*assecuratio lucri*) | Gave up an uncertain larger profit for a fixed smaller one, usually 5% |
+
+Together they gave the investor his capital back and a fixed return.[@GarciaUlecia1979, 129] Critics argued that the combination removed the risk that made a partnership a partnership, and left what was in substance a loan at interest. Among them were the Dominicans Cajetan and, later, Domingo de Soto.[@Decock2021, 238; @GarciaUlecia1979, 135, 139] Cajetan’s opinion is read in different ways: Decock calls the advice he gave in April 1515 almost wholly negative, while Noonan finds his opposition “very weak and hesitant”, since he would tolerate the contract where custom had already established it.[@Decock2021, 238; @Noonan1957, 211–12]
+
+The best-known defence came from Johannes Eck (born Johannes Maier at Egg an der Günz in 1486), who taught theology at Ingolstadt.[@Iserloh1959; @Haberlein2012, 180] Jakob Fugger commissioned an opinion on interest from him. In a *consilium* dated 11 September 1514, *in casu quinque de centenario* (“on the case of five in the hundred”), Eck argued that loan contracts at 5% were justified.[@Haberlein2012, 180; @FreiburgHsCatalogue, 158] He sent the tract to several universities, and on 12 July 1515 he defended the contract, under its popular German name of the “5 per cent contract”, in a disputation at Bologna against Johannes Faber, prior of the Dominicans of Augsburg.[@Haberlein2012, 181; @FreiburgHsCatalogue, 158; @Noonan1957, 208–9; @Decock2021, 238; @GarciaUlecia1979, 131] Jakob Fugger paid for the journey of Eck and his companions to Bologna; Noonan says the Fuggers, his friends, financed it in part.[@Haberlein2012, 181; @Noonan1957, 208–9 and n. 15; @GarciaUlecia1979, 131 n. 5] As Jones summarises his case, Eck held that usury occurred only when the lender meant to oppress the borrower, and that five per cent was lawful when the loan served a genuine business venture.[@Jones2008] The dispute ended without a decision, and the Church’s official position did not change.[@GarciaUlecia1979, 131 n. 5; @Noonan1957, 209; @Haberlein2012, 181]
+
+The question stayed open. On 21 October 1586 Sixtus V’s bull *Detestabilis avaritia* condemned partnership contracts in which the investor’s capital was to stay “always safe and whole” (*semper salvum ... et integrum*) even if it was lost by chance, or a fixed sum was promised for each year or month. It declared such contracts usurious and unlawful, and put those who made them under the penalties for manifest usurers.[@Bullarium1883, 783–86] In García Ulecia’s reading this amounted to a condemnation of the triple contract.[@GarciaUlecia1979, 142; @Noonan1957, 220] Noonan finds that it had little effect on the debate. Some theologians treated it as positive law that had nowhere been received, others as aimed only at partnerships that paid nothing for the insurance, and neither the theologians nor later popes took it to outlaw the triple contract.[@Noonan1957, 220–21]
+
+# 5. Titles, penalties and pledges
+
+[Where neither device fitted]{.newthought}, a lender could fall back on the extrinsic titles (*tituli extrinseci*) recognised in canon law. A loan itself could earn nothing, but circumstances outside it could justify compensation.[@Vermeersch1912; @Jones2008; @DeRoover1967, 261]
+
+1. *Damnum emergens* (loss arising). The lender could claim for actual loss caused by making the loan, a title the scholastics generally accepted.[@Vermeersch1912; @Jones2008; @DeRoover1967, 262]
+2. *Lucrum cessans* (profit ceasing). The lender could claim compensation (*interesse*) for the profit he gave up by not putting the money into trade.[@Vermeersch1912; @Jones2008] Most theologians, Aquinas among them, rejected it, since it threw the door wide open to usury.[@DeRoover1967, 262; @Noonan1957, 118] The canonist Hostiensis (Henry of Susa, died 1271), who was made cardinal of Ostia in 1261, was the first author to approve it without reservation, though only for a merchant who lent out of charity and did not make a habit of it.[@Noonan1957, 49, 118; @DeRoover1967, 258] The Franciscan Peter John Olivi (died 1298) argued on similar conditions that a merchant could claim for the profit he would probably have made.[@KirshnerLoPrete1984, 270–73; @DeRoover1967, 261 n. 19]
+3. *Poena conventionalis* (agreed penalty). A contract could fix a penalty for late repayment, which did not require the lender to prove a loss.[@Jones2008; @Vermeersch1912; @DeRoover1967, 262] The scholastics allowed it unless the loan was deliberately set to run so short that the borrower could not be expected to repay on time.[@DeRoover1967, 262; @KirshnerLoPrete1984, 272]
+
+Interest could also be booked under other names. Borrowers sometimes acknowledged a debt larger than the sum they had received, so that the record showed only the amount to be repaid.[@NoguesMarco2018, 8–9] When the papal treasury overdrew its account with the Medici, the bank could not charge interest on the debt. De Roover found that it made up the loss by overcharging the pope for the silks, brocades, jewels and other goods it supplied, until the papal auditors refused to pass its accounts unless the prices came down.[@DeRoover1963, chap. 9]
+
+[The Fuggers’ Tyrolean and Hungarian mining ventures are covered in [The loan behind the indulgence](fugger-reformation.html), §3.]{.marginnote}Lending against future output was another way to take a return without an interest charge. The Fuggers’ first loan to Archduke Sigismund of Tyrol, 3,000 florins in 1485, bore no interest but was paid back in silver: the archduke passed his right to buy the miners’ silver at a fixed price to his creditors.[@Haberlein2012, 35] In June 1488, in return for an advance of 150,000 florins, the Fuggers secured the entire output of the Schwaz silver mines at a fixed price of 8 florins, 3 of which went to pay off the loan. Their profit lay in the gap between that price and the silver’s market value. By the end of 1489 the loans to Sigismund came to more than 268,000 florins. When he abdicated in 1490, his successor Maximilian recognised the Fugger contracts, and in 1491 he took an advance of 120,000 florins, for which the firm received almost 30,000 marks of silver that year.[@Haberlein2012, 35–36] The Fuggers themselves raised much of the money they lent to Sigismund and Maximilian as outside capital at fixed rates of interest.[@Haberlein2012, 40]
+
+# 6. The council of 1515
+
+[The Fifth Lateran Council]{.newthought}, which sat from 1512 to 1517, took up the question through the *monti di pietà*. These were charitable pawnshops, promoted by Franciscans in Italian cities to protect the poor from moneylenders.[@Jones2008; @DeRoover1967, 264] To pay their staff and running costs they charged borrowers a small fee. Rates varied: in Florence the charge was set at 5% to 7½% a year, depending on the monte’s finances, and borrowers in practice paid 5%; at Prato the poor paid 10% until reforms of 1494 halved it.[@Menning1993, 60–61] Some theologians held that the monti were unlawful because the fee was usury.[@Tanner1990, 626] The Dominicans in particular went on challenging the legality of any interest the monti took, and Cajetan repeated his order’s complaint that they lived by usury.[@Menning1993, 103–4]
+
+At its tenth session, on 4 May 1515, the council issued the bull *Inter multiplices*, which approved the monti.[@Tanner1990, 625] In setting out the case of the monti’s opponents, the bull gave what it called “the real meaning of usury”: “when, from its use, a thing which produces nothing is applied to the acquiring of gain and profit without any work, any expense or any risk” (*nullo labore, nullo sumptu, nullove periculo*).[@Tanner1990, 626] Noonan notes that this passage may only summarise the opponents’ position, though the council can be read as accepting the definition.[@Noonan1957, 283] The decree itself held that a moderate charge for the monti’s expenses, from which they made no profit, was not to be “considered as usurious”, and that such lending was “meritorious and should be praised and approved”. Anyone who preached or argued against the decree incurred excommunication.[@Tanner1990, 627]
+
+How far the bull reached beyond the monti is a matter of interpretation. Garren, writing on his own website, sees in it the victory of Franciscan reasoning, and argues that what counted as a just return to the monti later widened from expenses to opportunity cost and risk.[@Garren2026] The bull itself dealt with the monti, and it did not lift the ban: it allowed them a charge for their costs, not a profit.[@Tanner1990, 627] Menning describes it as extending to all Christendom the approval earlier popes had given individual monti for charging interest on loans against pawns.[@Menning1993, 104] Some later authors read its definition as allowing a charge for risk; Noonan rejects that reading, since the bull lists no risk among the causes for which a monte might charge, and he calls it “no authority for the risk title”.[@Noonan1957, 282–83]
+
+The devices compared:
+
+| Device              | Where the return came from                      | Justification offered                    |
+|---------------------|-------------------------------------------------|------------------------------------------|
+| Bill of exchange    | Difference in exchange rates between two markets | Distance, transport risk, currency risk  |
+| Dry exchange        | A bill sent abroad and returned unpaid          | Few; condemned as a disguised loan       |
+| Triple contract     | A fixed share of a partnership’s profit         | Three lawful contracts, each with risk   |
+| *Lucrum cessans*    | Compensation added to the principal             | The lender’s forgone profit              |
+| Monti fee           | A charge on pawn loans                          | Running costs, approved in 1515          |
+
+# 7. Who gained from the ban
+
+[Historians disagree]{.newthought} about what the ban did to credit. Raymond de Roover held that it hampered capitalism less than the Weber–Tawney school supposed, because banking could thrive by shifting from lending to exchange. But he also held that it raised both the cost and the risk of doing business. Bankers had to work through correspondents abroad and recover their fees from borrowers, and to that extent the ban “may even have retarded economic growth”.[@DeRoover1967, 270–71]
+
+Richard Ehrenberg, writing in 1896, had already described how lenders got round the ban: they added the interest to the capital, disguised loans as exchange deals and smuggled the interest into the exchange rate (*die Zinsen in den Wechselcours geschmuggelt*), or lent goods at a high valuation instead of cash.[@Ehrenberg1922, 33; @DeRoover1967, 270 n. 61] He also saw a cost. The Church and the lawyers drew their distinctions so finely, and disagreed so much, that lenders never escaped legal uncertainty, and an insolvent debtor, above all a bankrupt prince, could always invoke the ban to shake off his debts. In Ehrenberg’s view this pushed up the interest on princes’ loans still further.[@Ehrenberg1922, 33–34]
+
+Mark Koyama, developing de Roover’s point that some merchants could evade the ban more easily than others, argues that it worked as a barrier to entry.[@Koyama2010, 421] Lending at a profit was left to the small group of merchants able to write contracts complex enough to evade the Church’s rules, and implicit interest rates were higher than they would otherwise have been. On this view the ban did not stop interest-bearing credit; it let secular rulers, the Church and a small number of merchant-bankers earn monopoly rents from it, which helps explain why it lasted so long.[@Koyama2010, 420–21; @NoguesMarco2018, 8]
+
+# 8. Luther, the Fuggers and usury
+
+[The loan, the 1515 indulgence and the theses of 1517 are covered in [The loan behind the indulgence](fugger-reformation.html).]{.marginnote}[The best-documented link]{.newthought} between merchant banking and church finance in these years is the loan Jacob Fugger made to Albrecht of Brandenburg in 1514, repaid in part from the indulgence Leo X authorised in 1515.[@Schulte1904, 104; @Haberlein2020] It is told in a separate handout, which finds no clear evidence that Luther knew the details of the arrangement when he wrote against the indulgence in 1517.
+
+Luther’s open attacks on merchant finance came later. In *To the Christian Nobility of the German Nation* (1520) he complained that Roman avarice had begun “to transfer this trade and sell it to the Fuggers of Augsburg”, so that “the lending, trading, and buying of bishoprics and benefices” had “now come to the right place”. Later in the same work, after attacking the *zinskauf*, the purchase of a yearly rent that let a lender avoid calling his return interest, he wrote: “we must put a bit in the mouth of the Fuggers and similar companies.”[@Luther1520; @Haberlein2020]
+
+In *Von Kauffshandlung und Wucher* (On Commerce and Usury, 1524) he widened the attack to merchant practice in general.[@Luther1524; @Haberlein2020] He singled out the merchants’ “chief maxim which is the basis of all their sharp practices and financial operations”: “I may sell my goods as dear as I can.” That, he wrote, “is giving place to avarice and opening every door and window to Hell”.[@Luther1524, 174] Of the great trading companies he asked “what man is so stupid as not to see that companies are nothing else than straight and pure monopolies?”[@Luther1524, 187] Häberlein notes that he judged their practices incompatible with justice and the common good.[@Haberlein2020]
+
+These writings show Luther treating trade and lending as moral questions for Christians and their rulers. They do not make the Reformation a revolt against the contracts described above: his economic treatises came after the indulgence controversy, not before it.
+
+# 9. Limits of the evidence
+
+The source this handout was edited from made strong claims on thin support. Five points need caution.
+
+1. *Weak sources.* A few claims rest on sources that are not scholarship: a personal blog essay (Garren), cited only for his own reading of the 1515 council, and a Catholic reference work of 1912. The decree of 1515 is quoted from Tanner’s translation, not from these.
+2. *Pages.* Most works are cited with pages. The exceptions are two books read in editions without the original page numbers: de Roover’s *Medici Bank*, cited by chapter, and the Estes–Wengert translation of Luther’s 1520 treatise.
+3. *Figures dropped.* The Fugger shares of European silver and copper output have been left out: no scholarly source read gives them.
+4. *Lawfulness.* The devices were not all accepted as lawful. Dry exchange was condemned by most theologians and by Pius V in 1571 (§3). The triple contract was disputed in its own time and condemned by Sixtus V in 1586, though on Noonan’s account the bull did not end the debate (§4). The sources here show debate rather than settled acceptance.
+5. *Cause.* Luther condemned the Fuggers and merchant practice, but nothing cited here shows that the devices in this handout helped cause the Reformation.
+
+::: {.verdict label="Caveat"}
+The devices themselves are well attested. Claims that the 1515 bull freed banking from the ban, or that these contracts helped cause the Reformation, go beyond the evidence cited.
+:::
+
+# 10. Interest by other names
+
+[Lending for profit]{.newthought} and the usury ban existed side by side for centuries. The ban did not disappear in this period, and merchant-bankers did not simply ignore it. They worked through forms the canonists would accept: an exchange of currencies, a partnership, compensation for loss. Theologians argued over each in turn.[@Noonan1957; @DeRoover1967, 265–66] What came out of that argument was not a free market in credit, but a set of rules about which returns a lender could defend, and in what words.
